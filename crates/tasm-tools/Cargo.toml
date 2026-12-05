@@ -1,0 +1,15 @@
+[package]
+name = "tasm-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI de inspeccion, catalogacion y extraccion de assets de The Amazing Spider-Man (2012)"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+indicatif.workspace = true
+rayon.workspace = true
+rusqlite.workspace = true
+tasm-asset = { path = "../tasm-asset" }
+walkdir.workspace = true

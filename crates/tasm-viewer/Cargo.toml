@@ -1,0 +1,16 @@
+[package]
+name = "tasm-viewer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Visor wgpu (Metal) de mallas y materiales de The Amazing Spider-Man (2012)"
+
+[dependencies]
+anyhow.workspace = true
+bytemuck.workspace = true
+clap.workspace = true
+glam.workspace = true
+pollster.workspace = true
+tasm-asset = { path = "../tasm-asset" }
+wgpu.workspace = true
+winit.workspace = true

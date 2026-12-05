@@ -1,0 +1,12 @@
+[package]
+name = "tasm-asset"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Lectura y parseo de solo lectura de los assets de The Amazing Spider-Man (2012)"
+
+[dependencies]
+flate2.workspace = true
+image.workspace = true
+memmap2.workspace = true
+thiserror.workspace = true

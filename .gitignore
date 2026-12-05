@@ -1,0 +1,21 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# macOS / Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Assets extraidos, bases de datos y exportaciones 3D
+*.pkz
+*.dds
+*.png
+*.glb
+*.obj
+*.mtl
+*.db
+/extracted/
+/extracted_cli/
+/sprint_out/
+/clean_textures_test/
